@@ -1,6 +1,6 @@
 # Yishai Zehavi
 
-Backend engineer in Israel, building tools for AI agents.
+Software engineer in Israel, building AI agents, tools and games.
 
 **Projects**
 - [hermes-notekeeper](https://github.com/zyishai/hermes-notekeeper): one memory for all your AI bots, in notes you own. A plugin for [Hermes Agent](https://github.com/NousResearch/hermes-agent) that finds the right notes before every reply.
