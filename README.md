@@ -1,12 +1,9 @@
 # Yishai Zehavi
 
-Backend engineer in Israel. I like designing systems that stay correct under load and failure, and I use AI coding agents as part of a documented, test-backed workflow.
+Backend engineer in Israel, building tools for AI agents.
 
-**Recent work**
-- [rate-limiter](https://github.com/zyishai/rate-limiter): three rate-limiting strategies behind a load balancer: an atomic Redis Lua token bucket, a local fallback when Redis degrades, fault injection with Toxiproxy, and k6 load tests, with the trade-offs written up in the README.
-- [sea-trader](https://github.com/zyishai/sea-trader): a terminal trading game built with Ink and XState, published on npm (`npx ctrader`).
-- [portal-v2](https://github.com/zyishai/portal-v2): a Ruby on Rails app for tutors' scheduling and management.
+**Projects**
+- [hermes-notekeeper](https://github.com/zyishai/hermes-notekeeper): one memory for all your AI bots, in notes you own. A plugin for [Hermes Agent](https://github.com/NousResearch/hermes-agent) that finds the right notes before every reply.
+- [sea-trader](https://github.com/zyishai/sea-trader): a trading game for the terminal, set in 19th century East Asia. Play it with `npx ctrader`.
 
-**Stack:** TypeScript, Node.js, React, PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, Kubernetes, Ruby on Rails, GitHub Actions.
-
-Portfolio: https://yishaizehavi.com
+**Contact:** [LinkedIn](https://www.linkedin.com/in/zyishai/) · [yishaizehavi.com](https://yishaizehavi.com)
